@@ -1,4 +1,4 @@
-# 🧮 array-merge-sort
+# 🧮 Array Merge Sort
 
 ### Merge Sort Implementation in Java
 
