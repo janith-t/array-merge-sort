@@ -31,7 +31,7 @@ Before running this project, make sure you have:
 
 1. Clone or download this repository.
 2. Open it in your preferred IDE.
-3. Locate and run the `MergeSortExample.java` file.
+3. Locate and run the `Main.java` file.
 4. Observe the step-by-step output of merge sort in the console.
 
 ---
@@ -41,7 +41,7 @@ Before running this project, make sure you have:
 By exploring this project, you’ll learn:
 
 - How merge sort recursively splits and merges arrays
-- The use of helper methods like `doMerge()` for efficient merging
+- The use of helper methods like `mergeSort()` for efficient merging
 - How to optimize code readability while maintaining logic integrity
 
 ---
